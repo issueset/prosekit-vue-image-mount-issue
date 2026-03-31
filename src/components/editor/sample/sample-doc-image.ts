@@ -8,7 +8,7 @@ export const sampleContent: NodeJSON = {
       content: [
         {
           type: 'text',
-          text: 'Paste or drop an image to upload it.',
+          text: 'These images will update their URLs randomly.',
         },
       ],
     },
