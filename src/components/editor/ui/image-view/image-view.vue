@@ -36,6 +36,7 @@ onMounted(() => {
     <img
       :src="url"
       alt="upload preview"
-      class="h-full w-full max-w-full max-h-full object-contain"
+      :data-selected="props.selected.value ? 'true' : undefined"
+      class="h-full w-full max-w-full max-h-full object-contain data-selected:outline-4 data-selected:outline-blue-500 data-selected:outline-offset-2"
     />
 </template>
